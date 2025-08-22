@@ -1,0 +1,268 @@
+* {
+    box-sizing: border-box;
+    margin: 0;
+    padding: 0;
+}
+
+body {
+    overflow-x: hidden;
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+html{
+    scroll-behavior: smooth;
+
+}
+
+:root {
+    --primary-color: #847a6b;
+    --secondary-font: "Amatic SC", sans-serif;
+}
+/***********************************************************/
+.nav-item a::before {
+    content: '';
+    width: 0%;
+    height: 2.5px;
+    border-radius: 5px;
+    background-color: #fff;
+    position: absolute;
+    bottom: 0;
+    left: 17px;
+    opacity: 0;
+    transition: all 0.5s;
+}
+
+.nav-item a:hover::before {
+    opacity: 1;
+    width: 60%;
+}
+
+nav {
+    box-shadow: 0 0 6px rgba(0, 0, 0, 0.3);
+}
+
+
+
+/*********************************************************/
+.home {
+    background-image: url(images/spacejoy-RqO6kwm4tZY-unsplash.jpg);
+    background-position: center;
+    background-size: cover;
+}
+
+.layer {
+    background-color: rgba(0, 0, 0, 0.481);
+}
+
+nav {
+    background-color: #847a6b9d;
+}
+
+h1 {
+    font-size: 90px;
+}
+
+a {
+    text-decoration: none;
+}
+
+.bn2 {
+
+    font-size: 20px;
+    padding: 15px 40px;
+    transition: all 1s;
+    background-color: var(--primary-color);
+    color: aliceblue;
+}
+
+.bn1 {
+    border: 2px solid white;
+    font-size: 20px;
+    padding: 15px 40px;
+    transition: all 1s;
+    background-color: transparent;
+    color: aliceblue;
+}
+
+.bn2:hover {
+    background-color: aliceblue;
+    color: black;
+}
+
+.bn1:hover {
+    background-color: aliceblue;
+    color: black;
+}
+
+/*****************************GOAL SECTION*************************/
+p {
+    font-family: "Inter", 'Courier New', Courier, monospace;
+}
+
+
+.socail-icons li a {
+    color: var(--primary-color);
+}
+
+
+button {
+    font-family: "Inter", 'Courier New', Courier, monospace;
+
+}
+
+/**********************************************/
+.portifolo h3 {
+    font-family: var(--secondary-font);
+}
+
+.portifolo span {
+    color: var(--primary-color);
+}
+
+.headg {
+    font-size: 70px;
+}
+
+.portifolo-content i {
+    color: #BCA88D;
+}
+
+.spanaya {
+    color: #BCA88D;
+
+}
+
+.portifolo {
+    background-color: #F5F5F5;
+}
+
+.head h3 {
+    font-size: 70px;
+}
+
+
+.layerg {
+    top: 0;
+    bottom: 0;
+    right: 0;
+    left: 0;
+    transition: all 0.5s;
+    z-index: 2;
+    overflow-y: hidden;
+    transform: translateY(100%);
+    background-color: #bca88d5c;
+}
+
+.card:hover .layerg {
+    transform: translateY(0%);
+}
+
+.portifolo-content .card img {
+    transition: all 1s;
+
+}
+
+.portifolo-content .card:hover img {
+    transform: scale(1.3);
+
+
+}
+
+.nav-pills {
+    justify-content: center;
+}
+
+.nav-pills button {
+    color: var(--primary-color);
+}
+
+
+.nav-pills .nav-link.active,
+.nav-pills .show>.nav-link {
+    background-color: var(--primary-color);
+}
+
+.nav-link:hover {
+    color: var(--primary-color);
+}
+
+
+/****************************************/
+.caro-btn {
+    background-color: rgba(255, 255, 255);
+    transition: all 1s;
+
+}
+
+.caro-btn:hover {
+    background-color: rgba(255, 255, 255, 0.464);
+
+}
+
+.carousel-indicators [data-bs-target] {
+    width: 15px;
+    height: 15px;
+    border-radius: 100%;
+    margin-right: 7px;
+}
+.carousel h4 {
+    margin-bottom: 48px;
+}
+/***********************************************/
+.card-title {
+    color: #818181;
+    font-family: "Noto Serif Georgian";
+    font-weight: 400;
+    font-size: 15px;
+
+}
+
+.card-text {
+    color: #1c355e;
+
+    font-weight: 400;
+    font-size: 14px;
+    letter-spacing: 1px;
+    margin-top: 0;
+}
+
+/*************************************/
+.blog .head h3 {
+    font-family: var(--secondary-font);
+    font-size: 90px;
+}
+
+.blog .head h3 span {
+    color: var(--primary-color);
+}
+
+.blog {
+    background-color: #F5F5F5;
+}
+
+.blog .row .card {
+    box-shadow: 0 0 20px rgba(0, 0, 0, 0.2);
+}
+
+/*************************/
+
+.contact {
+    background-color: #F5F5F5;
+
+}
+
+.diivaya {
+    box-shadow: 0 0 10px rgba(0, 0, 0, 0.3);
+    padding-right: 30px;
+    padding-left: 30px;
+}
+
+.contact .btn button {
+    background-color: var(--primary-color);
+}
+
+/****************************************/
+footer {
+    background-color: #353330;
+}
